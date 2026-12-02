@@ -109,7 +109,7 @@ var TEXTS = {
     "app.alt": "The Job Listing app on a smartphone",
     "app.title1": "Download the",
     "app.title2": "App Today!",
-    "app.text": "It won’t be a bigger problem to find one video game lover in your neighbor. Since the introduction of Virtual Game, it has been achieving great heights so far as its popularity and technological advancement are concerned.",
+    "app.text": "Save interesting offers, get alerts about fresh jobs and apply in a few taps, wherever you are.",
     "app.available": "Available",
     "app.appstore": "on App Store",
     "app.available2": "Available",
